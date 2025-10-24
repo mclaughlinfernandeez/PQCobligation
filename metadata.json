@@ -1,0 +1,5 @@
+{
+  "name": "Neuro-PQC Legal Framework Explorer",
+  "description": "An interactive web application exploring the intersection of Post-Quantum Cryptography (PQC), Neurogenetics, and ADA Title II Litigation, featuring an AI-powered Q&A assistant.",
+  "requestFramePermissions": []
+}
