@@ -1,4 +1,3 @@
-
 import type { ReactNode } from 'react';
 import type { Chat } from '@google/genai';
 
@@ -6,6 +5,7 @@ export interface PqcStandard {
   title: string;
   description: string;
   relevance: string;
+  learnMore: ReactNode;
 }
 
 export interface LegalPrecedent {
